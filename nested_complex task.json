@@ -1,0 +1,37 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "info": {
+                "name": "Arun",
+                "age": 25
+            },
+            "location": {
+                "city": "Chennai",
+                "country": "India"
+            }
+        },
+        {
+            "id": 2,
+            "info": {
+                "name": "Kiran",
+                "age": 28
+            },
+            "location": {
+                "city": "Bangalore",
+                "country": "India"
+            }
+        },
+        {
+            "id": 3,
+            "info": {
+                "name": "Meena",
+                "age": 24
+            },
+            "location": {
+                "city": "Hyderabad",
+                "country": "India"
+            }
+        }
+    ]
+}
